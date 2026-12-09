@@ -8,6 +8,25 @@
 
 Banking Studio V3 is an independent educational project that translates a Python console exercise into a responsive banking simulator. It demonstrates how programming fundamentals, input validation and state management support a simple business workflow, without introducing unnecessary banking features.
 
+## Interface previews
+
+**Dark dashboard — timestamped deposits and withdrawals**
+
+![Banking Studio V3 dark dashboard with timestamped transactions](assets/dashboard-dark.webp)
+
+<details>
+<summary>Light theme and mobile view</summary>
+
+### Light theme
+
+![Banking Studio V3 light dashboard](assets/dashboard-light.webp)
+
+### Mobile view
+
+<img src="assets/mobile.webp" alt="Banking Studio V3 mobile interface" width="390">
+
+</details>
+
 ## Learning and professional context
 
 I developed this project during Session 04 of the Data Science & Machine Learning (AI) program at the [Egyptian Banking Institute (EBI)](https://ebi.gov.eg/), where we practiced Python fundamentals. The broader program explores machine learning, deep learning, generative AI, automation and their applications in banking. This exercise specifically focuses on programming foundations; it does not train a machine learning model or use AI for transaction decisions.
@@ -137,7 +156,8 @@ python-banking-studio/
 ├── test_banking.py  # Reproducible Python tests
 ├── .nojekyll        # Static hosting configuration
 ├── .gitignore       # Python cache and environment exclusions
-└── LICENSE          # MIT license for original project code
+├── LICENSE          # MIT license for original project code
+└── assets/          # Actual interface screenshots
 ```
 
 ## Author
